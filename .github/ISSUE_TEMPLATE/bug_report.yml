@@ -1,0 +1,83 @@
+name: Bug report
+description: Report something that did not work as expected in Fricle.
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        GitHub issues are public. Review screenshots and logs for private information before attaching them.
+        Report security vulnerabilities through the [security policy](https://github.com/fricle/fricle/security/policy).
+  - type: input
+    id: fricle-version
+    attributes:
+      label: Fricle version
+      description: Copy the full version string from Fricle’s About screen.
+    validations:
+      required: true
+  - type: dropdown
+    id: operating-system
+    attributes:
+      label: Operating system
+      options:
+        - macOS
+        - Windows
+        - Linux
+        - Other
+    validations:
+      required: true
+  - type: input
+    id: operating-system-version
+    attributes:
+      label: Operating system version
+      description: If another device was involved, include its OS and version too.
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Fricle area
+      options:
+        - Browser
+        - Remote desktop
+        - Files
+        - Terminal
+        - AI
+        - Image editor
+        - Website
+        - Not sure
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: List the steps in order, starting from a known screen or state.
+      placeholder: |
+        1. Open …
+        2. Select …
+        3. Observe …
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behavior
+      description: Include the exact error message if you saw one.
+    validations:
+      required: true
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: Screenshots or screen recording
+      description: Paste or drag in an image or recording if it shows the problem.
+  - type: textarea
+    id: event-viewer
+    attributes:
+      label: Event Viewer log
+      description: If available, open Fricle’s Event Viewer and paste the entries from around the time of the problem. Remove private details first.
+      render: text

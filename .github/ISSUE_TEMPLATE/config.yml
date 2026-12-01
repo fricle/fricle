@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Security vulnerabilities
+    url: https://github.com/fricle/fricle/security/policy
+    about: See how to report a vulnerability privately.
+  - name: Questions and ideas
+    url: https://github.com/fricle/fricle/discussions
+    about: Ask a question or discuss an idea with the Fricle community.
+  - name: Contact Fricle support
+    url: https://github.com/fricle/fricle#community--support
+    about: Find the support email address for private or general inquiries.
