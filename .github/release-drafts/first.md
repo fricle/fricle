@@ -74,8 +74,8 @@ Connect your devices directly or through a relay server.
 
 ## Get started
 
-- [Download Fricle](https://fricle.com/download/)
+- [Download Fricle](https://fricle.com/en/download/)
 - [Quick start](https://fricle.com/docs/quick-start/)
 - [Documentation](https://fricle.com/docs/)
 
-**Download:** https://fricle.com/download/
+**Download:** https://fricle.com/en/download/

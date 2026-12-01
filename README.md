@@ -3,8 +3,8 @@
 </h1>
 
 <p align="center">
-  <a href="https://fricle.com/download/"><img src="https://img.shields.io/badge/platform-macOS%20%C2%B7%20Windows%20%C2%B7%20Linux-24292f" alt="Platform: macOS · Windows · Linux" /></a>
-  <a href="https://fricle.com/download/"><img src="https://img.shields.io/badge/download-fricle.com-1f883d" alt="Download" /></a>
+  <a href="https://fricle.com/en/download/"><img src="https://img.shields.io/badge/platform-macOS%20%C2%B7%20Windows%20%C2%B7%20Linux-24292f" alt="Platform: macOS · Windows · Linux" /></a>
+  <a href="https://fricle.com/en/download/"><img src="https://img.shields.io/badge/download-fricle.com-1f883d" alt="Download" /></a>
   <a href="https://fricle.com/docs/"><img src="https://img.shields.io/badge/docs-fricle.com%2Fdocs-0969da" alt="Docs" /></a>
   <a href="https://github.com/fricle/fricle/discussions"><img src="https://img.shields.io/badge/discussions-GitHub-8250df" alt="Discussions" /></a>
 </p>
@@ -15,7 +15,7 @@
   Fricle is a browser that opens your web pages, files, and other computers in one window. It brings together features from web browsers, remote desktop apps, file managers, terminals, and AI agent tools.
 </p>
 
-<h3 align="center"><a href="https://fricle.com/download/"><ins>Download Fricle</ins></a> &nbsp;·&nbsp; <a href="https://fricle.com/docs/"><ins>Read the docs →</ins></a></h3>
+<h3 align="center"><a href="https://fricle.com/en/download/"><ins>Download Fricle</ins></a> &nbsp;·&nbsp; <a href="https://fricle.com/docs/"><ins>Read the docs →</ins></a></h3>
 
 <p align="center">
   <img src="assets/fricle-demo.webp" alt="The script, the Home Server terminal, and the Studio PC screen fill a single Fricle window" width="960" />
@@ -300,7 +300,7 @@ The installed file is `fricle/SKILL.md` inside that folder. To add the skill by 
 
 ## Install
 
-1. **Download Fricle.** On the [download page](https://fricle.com/download/), choose your operating system and processor under **All platforms**.
+1. **Download Fricle.** On the [download page](https://fricle.com/en/download/), choose your operating system and processor under **All platforms**.
 2. **Install on each computer** you want to use. On macOS, open the `.dmg` and drag Fricle to **Applications**. On Windows, run the `.exe` and open Fricle from the Start menu. On Linux, run the desktop install command below. See [Install Fricle](https://fricle.com/docs/install/) for the full steps.
 3. **Connect.** On the device you want to reach, open **Manage connections** → **This computer** → **Remote access** and turn on **Allow remote access**. On your computer, choose **Manage connections** → **Add connection** → **Fricle Host**, enter the device’s address or device ID, and sign in.
 

@@ -10,7 +10,7 @@
 
 ## Install
 
-The Fricle desktop app also installs Fricle Host, which runs in the background and lets your other devices connect to this computer when you allow remote access, and `frc`. [Download Fricle](https://fricle.com/download/).
+The Fricle desktop app also installs Fricle Host, which runs in the background and lets your other devices connect to this computer when you allow remote access, and `frc`. [Download Fricle](https://fricle.com/en/download/).
 
 ### Fricle Host and frc only
 
