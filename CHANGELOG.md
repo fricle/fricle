@@ -2,7 +2,91 @@
 
 [Fricle release notes](https://fricle.com/en/release-notes/)
 
-## Fricle
+## 0.1.2 — December 6, 2026
+
+### New
+
+- You can dismiss all notifications in an expanded group at once with “Clear all”.
+
+### Improvements
+
+#### Setup and administration
+
+- If an update can’t be completed, you can keep using the previous version, and Fricle tells you what blocked the update.
+
+#### Remote access
+
+- With “Stay signed in” on, Fricle reconnects automatically after Fricle Host restarts and remembers your last choice for each device.
+- If sign-in fails, Fricle shows the reason and offers help, and you can sign in again right away with the new password.
+- In Manage connections, you can disconnect a connected device directly.
+
+#### Agents and automation
+
+- When you resume an AI conversation, you can read earlier messages right away.
+
+#### Workspace and settings
+
+- Basic is now the default theme.
+
+### Fixes
+
+#### Setup and administration
+
+- Fixed an issue where the first Fricle window opened behind other windows after an update on Windows.
+- Fixed an issue where Fricle wouldn’t update when run from outside the Applications folder on macOS.
+
+#### Remote access
+
+- Fixed an issue where a brief Wi-Fi interruption on the same network disconnected the remote desktop session.
+- Fixed an issue where double-clicking didn’t work when controlling a Mac remotely.
+
+#### Agents and automation
+
+- Fixed issues where AI conversation messages appeared out of order and Codex or Claude Code conversations couldn’t be resumed on Windows.
+
+#### Workspace and settings
+
+- Fixed an issue where tab search didn’t work correctly.
+
+#### Desktop and Fricle Host
+
+- Fixed an issue where Fricle Host stopped running when an error occurred during an operation.
+
+## 0.1.1 — December 2, 2026
+
+### New
+
+- You can now [add a device or turn off remote access](https://fricle.com/docs/remote-access-overview/) from the command line.
+
+### Fixes
+
+#### Setup and administration
+
+- Permission prompts that appeared together the first time you opened Fricle on macOS now appear when you first use a feature that needs them.
+- The Windows installer opens in front of other windows.
+
+#### Remote access
+
+- Other devices can connect after you quit Fricle if Fricle Host is set to start at login.
+- Connect in Remote desktop works again after Fricle Host restarts on the other device.
+
+#### Relay server
+
+- Resolved a conflict that could occur when running multiple relay nodes together.
+- Valid relay policy values that were previously rejected are now accepted.
+
+#### Apps
+
+- Capture previews appear together across all monitors when you press Control+1 on macOS or Alt+1 on Windows.
+- Alt+1 works again for screen capture on Linux.
+- Text and images copied from Clipboard history paste directly as text and images.
+- Fixed a problem that made Task Manager use more and more memory the longer it stayed open.
+
+#### Workspace and settings
+
+- The + button next to the clock opens the widget gallery again when the right sidebar is collapsed.
+
+## 0.1.0 — December 1, 2026
 
 Fricle is a browser that opens your web pages, files, and other computers in one window. Here is what you can do with it.
 
