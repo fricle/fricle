@@ -2,6 +2,68 @@
 
 [Fricle release notes](https://fricle.com/en/release-notes/)
 
+## 0.1.3 — December 8, 2026
+
+### New
+
+#### Agents and automation
+
+- Fricle AI can create folders and text files on connected devices and move or copy files between devices.
+- Claude Code and Codex can see images you attach in Fricle AI.
+- Fricle AI can measure volume over time and find silent sections and sudden spikes in audio or video.
+- Turn on “Captions” for an audio attachment to ask Fricle AI to transcribe speech.
+
+#### Workspace and settings
+
+- In “Recording sound”, you can choose “Automatic”, “Stereo”, or “Mono”.
+
+### Improvements
+
+#### Setup and administration
+
+- On Windows, Fricle reserves its update controls and remote control of protected screens for authorized Fricle apps.
+
+#### Remote access
+
+- After 10 failed attempts to sign in to a remote device, Fricle shows the remaining wait, and an administrator can unlock the account from another device.
+- If a direct device connection drops, Fricle switches to a relay to keep the session going.
+- You can switch a remote desktop session on Linux to a single window.
+
+#### Agents and automation
+
+- Fricle AI can use attachment details such as file format, duration, dimensions, and whether a video has audio.
+- Fricle AI fits large images into a grid and splits large batches across multiple sheets.
+- You can attach HEIC photos in Fricle AI, where rotated photos are shown upright to the model.
+- Fricle AI can transcribe speech from the audio track of a video attachment.
+
+#### Workspace and settings
+
+- On Linux, you can capture or record a single window.
+- On macOS, capturing or recording the screen and sharing a screen in the browser use the same Fricle Host permission.
+- You can save an open SQLite file as a connection with “Add to Connections”.
+- You can create sprite sheets in a folder on another device.
+- Video playback speed ranges from 0.25× to 8×.
+
+### Fixes
+
+#### Remote access
+
+- Fixed an issue where restrictions on an account’s AI tools were ignored when connecting through a relay.
+
+#### Workspace and settings
+
+- Fixed an issue where the Fricle AI and Explorer panes could be empty after restarting with the right sidebar closed.
+- Fixed an issue where Explorer could follow a file away from the folder you had opened or outside a locked Quick access folder.
+- Fixed issues where text fields could show an outdated value and custom colors would not apply.
+
+#### Browser
+
+- Fixed an issue where opening a local HTML file in a new tab could leave the tab blank.
+
+#### Desktop and Fricle Host
+
+- Fixed a delay when quitting Fricle on macOS.
+
 ## 0.1.2 — December 6, 2026
 
 ### New
