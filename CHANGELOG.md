@@ -2,6 +2,40 @@
 
 [Fricle release notes](https://fricle.com/en/release-notes/)
 
+## 0.1.4 — December 11, 2026
+
+### Improvements
+
+#### Terminal
+
+- You can set defaults for new sessions in Terminal settings.
+
+#### Apps
+
+- You can open SVG files in the Image editor app and convert them to image files such as PNG in the File Converter app.
+
+#### Remote access
+
+- Remote desktop sessions stay connected more reliably.
+
+#### Desktop and Fricle Host
+
+- On macOS, permission prompts now explain why Fricle Host needs access to a folder.
+
+### Fixes
+
+#### Browser
+
+- Fixed an issue where the Google sign-in window didn't open on some websites.
+
+#### Workspace and settings
+
+- Fixed an issue where a focus outline appeared around the app area when you opened an app.
+
+#### Desktop and Fricle Host
+
+- Fixed an issue on macOS where files stored only in iCloud couldn't be opened or sent to another device.
+
 ## 0.1.3 — December 8, 2026
 
 ### New
